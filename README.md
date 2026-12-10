@@ -2,7 +2,7 @@
 
 A security-focused Java library that detects SQL injection vulnerabilities by identifying literal values in SQL queries that should be parameterized using prepared statement bind variables.
 
-[![Maven](https://github.com/thomasleplus/java-sql-inspector/workflows/Maven/badge.svg)](https://github.com/thomasleplus/java-sql-inspector/actions?query=workflow:"Maven")
+[![Maven](https://github.com/thomasleplus/java-sql-inspector/actions/workflows/maven.yml/badge.svg?branch=main)](https://github.com/thomasleplus/java-sql-inspector/actions?query=workflow:"Maven"+branch:main)
 
 ## Overview
 
